@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-11-28T14:41:26.737658+00:00",
+  "validatedAt": "2026-12-04T12:29:43.930742+00:00",
   "source": "ANAF",
   "brand": "FlowX.AI",
   "anaf": {
@@ -56,25 +56,7 @@
     "onrcStatus": 0,
     "onrcStatusLabel": "Funcțiune"
   },
-  "peviitor": {
-    "id": "43346505",
-    "company": "FLOWX.AI R&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;D S.R.L.",
-    "brand": "FlowX.AI",
-    "status": "activ",
-    "location": [
-      "MUNICIPIUL BUCUREŞTI, SECTOR 1, PŢA CHARLES DE GAULLE, NR.15, CLADIREA CHARLES DE GAULLE, ET.9"
-    ],
-    "website": [
-      "https://flowx.ai"
-    ],
-    "career": [
-      "https://apply.workable.com/flowxai/"
-    ],
-    "lastScraped": "2026-11-27",
-    "scraperFile": "https://github.com/amaliatanase/flowxai-scraper/actions/workflows/scrape.yml",
-    "_version_": 1883026835629932544,
-    "_root_": "43346505"
-  },
+  "peviitor": null,
   "summary": {
     "company": "FLOWX.AI R&D S.R.L.",
     "cif": "43346505",
