@@ -1,4 +1,4 @@
-# FLOWX.AI R&D S.R.L.
+# FLOWX.AI R&amp;D S.R.L.
 
 ## Company Info
 
@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, PŢA CHARLES DE GAULLE, NR.15, CLADIREA CHARLES DE GAULLE, ET.9 |
 | Website | [https://flowx.ai](https://flowx.ai) |
 | Careers | [https://apply.workable.com/flowxai/](https://apply.workable.com/flowxai/) |
-| Last Scraped | 2026-12-05 |
+| Last Scraped | 2026-12-06 |
 
 ## Current Job Listings (1)
 
-_Generated: 2026-12-05T14:51:28.468932+00:00_
+_Generated: 2026-12-06T14:50:24.634875+00:00_
 
 ### Business Analyst, Bucharest
 
