@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, PŢA CHARLES DE GAULLE, NR.15, CLADIREA CHARLES DE GAULLE, ET.9 |
 | Website | [https://flowx.ai](https://flowx.ai) |
 | Careers | [https://apply.workable.com/flowxai/](https://apply.workable.com/flowxai/) |
-| Last Scraped | 2026-12-14 |
+| Last Scraped | 2026-12-16 |
 
 ## Current Job Listings (3)
 
-_Generated: 2026-12-14T23:46:40.653622+00:00_
+_Generated: 2026-12-16T01:42:01.404288+00:00_
 
 ### Business Analyst, Bucharest
 
