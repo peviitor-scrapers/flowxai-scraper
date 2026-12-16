@@ -14,7 +14,7 @@
 
 ## Current Job Listings (3)
 
-_Generated: 2026-12-16T01:42:01.404288+00:00_
+_Generated: 2026-12-16T16:27:00.482592+00:00_
 
 ### Business Analyst, Bucharest
 
