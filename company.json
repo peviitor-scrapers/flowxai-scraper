@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-19T11:11:37.199192+00:00",
+  "validatedAt": "2026-12-20T11:20:05.641419+00:00",
   "source": "ANAF",
   "brand": "FlowX.AI",
   "anaf": {
@@ -57,16 +57,27 @@
     "onrcStatusLabel": "Funcțiune"
   },
   "peviitor": {
-    "id": "43370465",
-    "company": "FLOWX.AI BUSINESS SYSTEMS S.R.L.",
+    "id": "43346505",
+    "company": "FLOWX.AI R&D S.R.L.",
+    "brand": "FlowX.AI",
     "status": "activ",
     "location": [
       "judet: Bucureşti",
       "localitate: Bucureşti Sectorul 1",
       "adresa: România, Bucureşti, Bucureşti Sectorul 1, CHARLES DE GAULLE, 15, 9, 1, 11857, CLADIREA CHARLES DE GAULLE"
     ],
-    "_version_": 1883882815674646533,
-    "_root_": "43370465"
+    "website": [
+      "https://flowx.ai"
+    ],
+    "career": [
+      "https://apply.workable.com/flowxai/"
+    ],
+    "lastScraped": "2026-12-19",
+    "scraperFile": "https://github.com/amaliatanase/flowxai-scraper/actions/workflows/scrape.yml",
+    "blocked": "no",
+    "noscraper": "no",
+    "_version_": 1885005057204682776,
+    "_root_": "43346505"
   },
   "summary": {
     "company": "FLOWX.AI R&D S.R.L.",
